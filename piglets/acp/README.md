@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Pi-in-Go/pig-acp/main/assets/card.webp" alt="pig-acp — PiG Piglet" width="100%">
+</p>
+
 # acp
 
 PiG as an agent for editors that speak the [Agent Client Protocol](https://agentclientprotocol.com) (ACP), such as [Zed](https://zed.dev). A Go port of [pi-acp](https://github.com/svkozak/pi-acp) by Sergii Kozak (MIT). See the Package [`components/acp`](https://github.com/Pi-in-Go/pigpen/blob/main/components/acp/README.md) for the protocol coverage, the limits and the evidence.
