@@ -33,3 +33,7 @@ The Piglet Binary does not speak ACP by itself: ACP is JSON-RPC on stdio, so the
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## Trademark
+
+PiG is an independent project inspired by Pi. Pi is a trademark of Earendil Inc. PiG is not affiliated with, endorsed by, or sponsored by Earendil Inc.
